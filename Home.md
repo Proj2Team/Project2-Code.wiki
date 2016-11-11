@@ -14,7 +14,7 @@ Client has it's own requirements, but I don't feel like posting them here right 
 
 Show client almost completed project	        12/7
 
-Select 2 Presentation Times			12/1  (Using Doodle)
+**Select 2 Presentation Times			12/1  (Using Doodle) DONE**
 
 Code and Documentation                          12/20 11:59:59pm EST
 
