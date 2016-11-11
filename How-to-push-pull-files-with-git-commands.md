@@ -22,6 +22,10 @@ Example, if I'm in the main directory, and I want to commit README.docx and Comm
 
     git add README.docx studentSlide/CommonMethods.php
 
+You can also add all modified and deleted files by typing:
+
+    git add -u
+
 I can check what files I want to commit by typing:
 
     git status
