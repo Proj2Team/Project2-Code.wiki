@@ -2,8 +2,7 @@ Just figured out how to do this...
 
 1. Copy and paste this code in headder
 
-`
-<script language="JavaScript">
+`<script language="JavaScript">
 	
 	function checkUncheckAll(source) {
 
@@ -19,8 +18,7 @@ Just figured out how to do this...
 	
         }
 
-</script>
-`
+</script>`
 
 2. Make sure all checkboxes you want to toggle have the name 'cb'
 
