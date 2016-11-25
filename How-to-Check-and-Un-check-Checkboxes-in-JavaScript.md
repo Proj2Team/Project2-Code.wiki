@@ -3,8 +3,8 @@ Just figured out how to do this...
 1. Copy and paste this code in headder
 
 `<script language="JavaScript">`
-`	
-	function checkUncheckAll(source) {
+	
+	`function checkUncheckAll(source) {
 
 		checkboxes = document.getElementsByName('cb');
 		
@@ -16,8 +16,7 @@ Just figured out how to do this...
 		
                 }
 	
-        }
-`
+        }`
 `</script>`
 
 2. Make sure all checkboxes you want to toggle have the name 'cb'
