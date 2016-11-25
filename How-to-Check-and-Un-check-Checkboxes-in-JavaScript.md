@@ -5,6 +5,7 @@ Just figured out how to do this...
 `<script language="JavaScript">`
 	
 `
+
 	function checkUncheckAll(source) {
 
 		checkboxes = document.getElementsByName('cb');
@@ -18,6 +19,7 @@ Just figured out how to do this...
                 }
 	
         }
+
 `
 `</script>`
 
