@@ -2,7 +2,8 @@ Just figured out how to do this...
 
 1. Copy and paste this code in headder
 
-`<script language="JavaScript">
+`
+<script language="JavaScript">
 	
 	function checkUncheckAll(source) {
 
@@ -25,7 +26,7 @@ Just figured out how to do this...
 
 Example:
 
-`<input type='checkbox' **name='cb'** value='eight'> 8:00am - 8:30am<br><br>`
+`<input type='checkbox' name='cb' value='eight'> 8:00am - 8:30am<br><br>`
 
 3. Create a "Select All" checkbox (no name necessary). Include the toggle function in the html tag.
 
