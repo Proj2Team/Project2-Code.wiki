@@ -16,7 +16,7 @@ Show client almost completed project	        12/7
 
 **Select 2 Presentation Times			12/1  (Using Doodle) DONE!**
 
-Code and Documentation                          12/20 11:59:59pm EST
+Code and Documentation                          12/19 11:59:59pm EST
 
-Live Presentations                              (Late December)
+Live Presentations                              12/21 2:30pm
 
